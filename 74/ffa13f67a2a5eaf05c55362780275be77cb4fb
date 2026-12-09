@@ -1,0 +1,18 @@
+Casks/memory-pulse.rb
+  h_d558d37b91051b 1-17
+LICENSE
+  h_d558d37b91051b 1-21
+README.md
+  h_d558d37b91051b 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "74ffa13f67a2a5eaf05c55362780275be77cb4fb",
+  "prompts": {},
+  "humans": {
+    "h_d558d37b91051b": {
+      "author": "shamim khaled <4284412+shamim23@users.noreply.github.com>"
+    }
+  }
+}
