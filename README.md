@@ -6,6 +6,8 @@ Install the latest release:
 brew install --cask shamim23/memory-pulse/memory-pulse
 ```
 
+Homebrew 7 and later may ask you to review and trust this third-party tap. After reviewing [the cask](Casks/memory-pulse.rb), run `brew trust shamim23/memory-pulse`, then repeat the install command.
+
 Upgrade later:
 
 ```bash
